@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: affectionate-bell-00e9f1ac09-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: affectionate-bell-00e9f1ac09
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
